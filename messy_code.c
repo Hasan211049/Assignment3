@@ -27,7 +27,7 @@ int main() {
         }
         if(s>max){
             max=s;
-            pos=i;
+            pos=i + 1;
         }
     }
     printf("Topper: %s with total %d\n",n[pos],max);
